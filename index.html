@@ -3085,9 +3085,41 @@ function _enScrub(s){
   }
   return changed ? out : s;
 }
+const CLEAN_UI_COPY={"我在。你忙你的。":["喵。","Meow."],"这一段我陪你，不吵你。":["专心吧。","Time to focus."],"这一段我陪你。不吵你，也不计时。":["专心吧。","Time to focus."],"我先眯一会儿，有事叫我。":["睡一会儿。","Off for a nap."],"伸个懒腰，再回来。":["伸个懒腰。","A little stretch."],"刚才这一段，是真的用上了。":["完成啦！","All done!"],"刚才这一段，是真的用上了。剩下的时间好好歇。":["完成啦！","All done!"],"今天到这儿就好。好好休息。":["休息一下。","Time to rest."],"今天到这儿就好。做完的不用再想，好好休息。":["今天辛苦啦。","Nice work today."],"今天没做，也不用补。今天也辛苦了，好好休息。":["明天见。","See you tomorrow."],"这一晚歇得不错，剩下的时间也归你。":["休息结束。","Break complete."],"好好休息，也是安排的一部分。":["休息一下。","Time to rest."],"被鼓励":["开心","Happy"],"鼓励":["开心","Happy"],"好好休息":["休息","Rest"],"待机":["日常","Idle"],"在呢。":["喵。","Meow."],"我在这儿。":["喵。","Meow."],"去倒杯水，我等你。":["喝点水吧。","Have some water."],"尾巴借你摸一下。":["摸摸头。","A little head pat."],"我也眯一会儿，不吵你。":["打个盹。","A quick nap."],"先空出来。不着急，忙你的。":["这次已取消。","Skipped this time."],"这次先不排。再睡会儿，不补。":["再睡会儿吧。","Get a little more sleep."],"这次先不排。先忙你的，不催你。":["这次已取消。","Skipped this time."],"陪伴 · 完全可选":["猫咪陪伴","Cat companion"],"要不要一只猫陪着？":["选择你的猫咪","Choose a companion"],"它不会催你，也不参与打分。不选，Life OS 一样能用。":["可跳过，之后也能选择。","Optional. Choose one later."],"它会一直在桌面角落和 App 里，不催你，也不参与打分。没有它，Life OS 一样能用。":["在 Life OS 里陪伴你。","Your companion in Life OS."],"选中后它会一直在桌面和 App 里，会轻轻动一动，也会陪你专注和休息。先看三只，其余两只可以展开慢慢选。":["随时可更换或关闭。","Switch or remove your companion anytime."],"让它先休息（移除陪伴）":["关闭陪伴","Turn off companion"],"先点一只猫":["请选择","Choose a cat"],"就选它":["确认选择","Confirm"],"先只看三只":["收起","Show fewer"],"先不要，回首页":["暂不选择","Skip"],"看看它现在的样子":["选择动作","Choose a pose"],"换一个状态":["选择动作","Choose a pose"],"ON DESKTOP · 常在":["COMPANION","COMPANION"],"桌面陪伴 · 在哪都在":["猫咪陪伴","Cat companion"],"桌面陪伴":["猫咪陪伴","Cat companion"],"选中一只后，它会一直待在桌面和 App 里。":["选择一只猫咪作为陪伴。","Choose a cat companion."],"平时它会跟着你在做的事自己换：专注、鼓励和休息时，它会切换对应的陪伴状态。这里只是让你先看看它的样子。":["点选动作预览。","Tap to preview a pose."],"去陪伴页看全部设置":["陪伴设置","Companion settings"],"以后我就在桌面上陪着你。不催你。":["你好呀！","Hello!"],"以后它会在桌面上陪着你，不催你，也不打分。":["已选择陪伴猫咪。","Companion selected."],"已收起陪伴，桌面和首页都恢复清爽。":["已关闭陪伴。","Companion turned off."],"爱凑近看看":["好奇","Curious"],"安静，慢一点":["温柔","Gentle"],"话少，擅长发呆":["安静","Quiet"],"看着严肃，其实困":["沉稳","Calm"],"软乎乎，爱挨着人":["亲人","Affectionate"],"不用注册。你的时段、计划和猫猫，存在这台设备上。":["无需注册，数据保存在本机浏览器。","No sign-up. Data stays in this browser."],"今天还没安排。":["今天暂无安排","No plans today"],"不用先填什么。想设的时候，再设。":["设置常用时段，即可开始安排计划。","Set your usual availability to start planning."],"可以先看看，两件都能跳过":["开始设置","Get started"],"平时有空":["常用时段","Availability"],"设置平时有空的时段":["设置常用时段","Set availability"],"选一件最近想做的事":["添加计划","Add a plan"],"最近想做":["近期计划","Upcoming plans"],"最近在推进":["近期计划","Current plans"],"之后想做再说":["未完成设置","Setup"],"今天先不排，也可以。":["今日无计划","No plans today"],"时间是你的，不用现在决定。":["随时添加计划。","Add a plan anytime."],"想安排时，从这里开始":["常用设置","Settings"],"再设一下平时有空的时段。":["请设置常用时段","Set your availability"],"设好后，我才知道什么时候给你留时间。只设一次，之后默认重复。":["根据常用时段生成安排，每周自动重复。","Plans use your usual weekly availability."],"已经放进":["已添加","Added"],"去设置平时时段":["设置常用时段","Set availability"],"还差一件最近想做的事，我就能给你建议。不着急，今天先不排也可以。":["添加计划后即可生成时间建议。","Add a plan to get a suggestion."],"时间先留空。":["暂无可用时段","No available time"],"给你的建议":["今日建议","Today's suggestion"],"就这样":["确认安排","Confirm"],"今天到这儿":["结束今日安排","Finish for today"],"临时有事？":["调整日程","Change schedule"],"不打卡 · 不打分":["已安排","Scheduled"],"完成了":["完成","Complete"],"改一下":["调整","Adjust"],"取消这次":["取消本次","Cancel this time"],"已完成（猫在替你高兴）":["已完成","Completed"],"今天到这儿（不补）":["今日结束","Finished for today"],"今天到这儿 · 不补":["今日结束","Finished for today"],"今天先这样。":["今日安排已结束","Today's plans are finished"],"今天该歇的歇了，没做的也不用补到明天。洗个澡，早点睡。":["未完成的安排不会自动顺延。","Unfinished plans won't carry over."],"没做的不用补到明天，也不用现在补。洗个澡，早点睡，明天的日常时段照常。":["明天按原日程安排。","Your normal schedule resumes tomorrow."],"重新看看建议":["生成建议","Get suggestion"],"今晚先不排。":["今晚暂无安排","No plans tonight"],"这次先不排。":["本次已取消","Cancelled"],"这几天先不排。":["日程已暂停","Schedule paused"],"今天例外 · 不排":["今日暂停","Paused today"],"今天先不排。":["今天暂无安排","No plans today"],"平时什么时候有空？":["设置常用时段","Set your availability"],"设一次，默认每周重复。只用来帮你找合适的时间，不会把时间排满。":["设置一次，每周重复。","Set once, repeat weekly."],"多久重复一次":["重复设置","Repeat"],"适合专注、出门，或需要整块时间的事。":["适合需要集中时间的活动。","For activities needing a longer block."],"还没有完整时段。可以加一个，或先只留碎片时间。":["暂无完整时段。","No longer blocks yet."],"还没有碎片时间。需要时再加。":["暂无碎片时间。","No short blocks yet."],"要出门，或某天不方便？":["临时日程变更","Schedule exceptions"],"设置暂停 / 例外":["设置临时日程","Set exceptions"],"旅行暂停几天，到时间自动恢复；也可以只改某一天。":["可暂停数天，或调整指定日期。","Pause for several days or adjust one date."],"保存，之后每周生效":["保存","Save"],"先不改，回首页":["取消","Cancel"],"先不设，回首页":["取消","Cancel"],"最近想推进什么？":["添加计划","Add a plan"],"不用想完整。先选个方向，例子可以改。":["选择分类。","Choose a category."],"想动起来，或为一件想做的事练身体":["训练、健身与健康","Fitness, training and health"],"有截止日，想一步步做完":["有明确期限的项目","Projects with a deadline"],"想学会一样东西，或保持练习":["学习新技能与日常练习","Skills and regular practice"],"看剧、见朋友、好好吃饭、发呆":["娱乐、社交与休息","Leisure, social time and rest"],"都不合适？从你自己的话开始":["自定义计划","Custom plan"],"从一个例子开始":["选择计划模板","Choose a template"],"点一个就能改，不用从空白开始。":["模板内容可修改。","Edit any template."],"自己写一个":["自定义","Custom"],"先不选，回首页":["返回","Back"],"想做的事（可以改）":["计划名称","Plan name"],"只用来倒排，不会天天催。":["用于安排项目进度。","Used to plan your project."],"上线前，哪些部分必须能看？":["需要完成哪些内容？","What needs to be finished?"],"先划出这次的范围，不用一次拆完整个项目。":["选择主要目标。","Select your main goals."],"这周你想先推进哪一步？":["本周优先完成什么？","What's the priority this week?"],"先推进最重要的一步，剩下的以后再拆。":["选择本周重点。","Choose one priority."],"第一次建议会这样留时间":["时间安排预览","Schedule preview"],"短一点没关系，先放进日常里。":["设置单次时长。","Set the session length."],"按你现在的节奏来，不用先定得很满。":["设置重复频率。","Set the frequency."],"放在哪里？":["选择可用时段","Choose a time"],"建议放进合适的碎片时间，不占晚上整块时间。":["可选择完整时段或碎片时间。","Choose a longer or shorter block."],"从你的碎片时段里拿一小段，不占晚上。":["利用碎片时间。","Use a short time block."],"只占一小段，剩下的时间照常不排。":["使用部分可用时间。","Use part of the available time."],"保存后会这样留":["时间安排预览","Schedule preview"],"为了什么？":["训练目标","Training goal"],"有一个想去成的理由，比单纯坚持更有用。":["选择你的目标。","Choose your goal."],"这周先练什么？":["本周训练重点","Training focus this week"],"只练眼下最有用的一项，不用一次练全。":["选择训练重点。","Choose a focus."],"留两段完整时间，不往通勤里硬塞。":["设置训练频率与时长。","Set frequency and duration."],"不往通勤里硬塞；两段都在完整空闲里，不占满整晚。":["建议使用完整时段。","Longer time blocks are recommended."],"第一次会先这样留":["时间安排预览","Schedule preview"],"想留多久？":["时长","Duration"],"休息不用等到事情做完。留一段就够了。":["设置休息时长。","Set the duration."],"想放在哪类时段？":["选择可用时段","Choose a time"],"放进完整时段里，不挤进碎片时间。":["选择方便的时间。","Choose a convenient time."],"会这样留时间":["时间安排预览","Schedule preview"],"想推进什么？":["计划内容","Plan details"],"一句话就够，之后再慢慢改。":["输入计划内容。","Enter your plan."],"第一次先少一点，做起来再说。":["设置单次时长。","Set the session length."],"放在你平时有空的地方，剩下的时间不排。":["请选择时段。","Choose a time."],"不挤进碎片时间。":["完整时段。","Longer block."],"从早上开始，慢慢做。":["早上时段。","Morning."],"保存，回首页看建议":["保存计划","Save plan"],"删除这件事":["删除计划","Delete plan"],"先不保存，回首页":["取消","Cancel"],"想放几件都行，不必一次想全。今晚先做哪件，也由你决定。":["管理你的近期计划。","Manage your current plans."],"放几件想做的事，不必一次想全。这里不是待办清单。":["添加近期目标或日常安排。","Add a goal or routine."],"开始前 10 分钟，猫来问一句；不响铃，也不催。":["开始前 10 分钟提醒（应用内）。","An in-app reminder 10 minutes before."],"还没设平时有空的时段。设好后，我才会给建议。":["请先设置常用时段。","Set your usual availability first."],"还没有放进想做的事。":["暂无计划","No plans yet"],"可以放好几件，想到什么先放什么。今天先不排也可以。":["添加近期计划，生成时间建议。","Add a plan to get a schedule."],"选一件想做的事":["添加计划","Add a plan"],"再加一件想做的事":["添加计划","Add a plan"],"今天先不排":["今日不安排","Skip today"],"想同时推进几件都可以。没做完的不会自动堆到明天，也不用一次想全。":["未完成的安排不会自动顺延。","Unfinished plans won't carry over."],"今晚怎么了？":["调整今晚安排","Adjust tonight"],"可以直接告诉我，不用重填日常时段。":["只调整今晚，常用时段不变。","Changes tonight only."],"换一个说法":["返回","Back"],"想换到什么时候？":["选择新时间","Choose a new time"],"只有你选了时间，才会改到那一天。今晚先空出来，不会自动顺延。":["选择本次改期的时间。","Choose a new time for this session."],"留多久，你定。":["调整时长","Adjust duration"],"只改这一次建议，不动日常时段；少一点也可以，剩下时间不排。":["仅修改本次安排。","This session only."],"改完后会是这样":["调整预览","Preview"],"改这次":["确认调整","Confirm"],"先不改":["取消","Cancel"],"要出门几天？":["暂停日程","Pause schedule"],"暂停期间不提醒，也不给建议；到期自动恢复，不用回来手动打开。":["暂停期间不提醒，到期自动恢复。","Reminders resume when the pause ends."],"先不设，回去":["取消","Cancel"],"哪一天不方便？":["选择暂停日期","Choose a date"],"只改这一天，其他星期的日常时段不变。日期选择只在这种例外里出现。":["仅这一天暂停，其他日期不变。","Pause this day only."],"这一天先不排，也不给建议；第二天照常。":["次日自动恢复。","Resumes the following day."],"猫来提醒 · 不催你":["日程提醒","Schedule reminder"],"今天已经做完":["已完成","Completed"],"今天可以做":["按计划进行","Keep schedule"],"今天没起来":["跳过本次","Skip"],"今天有安排":["临时有事","Something came up"],"已回应 · 可以做":["已确认","Confirmed"],"已回应 · 已完成":["已完成","Completed"],"已回应 · 再睡会儿":["已跳过","Skipped"],"已回应 · 先空出来":["已取消","Cancelled"],"已经做完了？那更要歇会儿。":["已完成","Completed"],"没事，再睡会儿。":["已跳过","Skipped"],"好，先不排这一次。":["本次已取消","Cancelled"],"好，今早先空出来。":["今早已取消","Cancelled this morning"],"好，这次先空出来。":["本次已取消","Cancelled"],"今天已经做完。猫替你高兴，不用再补。":["已完成。","Completed."],"换个回应":["修改选择","Change response"],"回到刚才":["关闭","Close"],"到点提醒已关。到「计划」里打开，猫才会在开始前 10 分钟问一句。":["提醒已关闭，可在计划页开启。","Reminders are off. Enable them in Plans."],"先放一件想做的事，猫才知道什么时候来提醒你。":["请先添加计划。","Add a plan first."],"放回「已留好」。还没做完也正常。":["已恢复为未完成。","Marked as incomplete."],"它记得的事":["使用记录","Activity history"],"还没放想做的事":["暂无计划","No plans"],"最近记下：":["最近：","Latest:"],"还没有经历记录。回应一次提醒，或完成、放下一次安排，它就会记住。":["暂无记录。","No activity yet."],"时段、计划和你的每次回应，都存在这台设备上。":["记录保存在本机浏览器。","History is stored in this browser."],"条经历":["条记录","records"],"看看记忆":["查看记录","View history"],"记忆 · 存在这台设备":["使用记录 · 本地","Activity history"],"你设过的时段、放进来的事、回应过的提醒，都记在这里。不用注册；换设备或清掉浏览器数据，就要重新开始。":["数据仅保存在本机浏览器，暂不支持跨设备同步。","Data is stored in this browser. Cross-device sync is not supported."],"本地记忆 · 只在这台设备":["本地数据","Local data"],"还没设。设过之后，这里会记着。":["未设置。","Not set."],"还没放。想做的事放进来，它才会记着该什么时候留时间。":["暂无计划。","No plans yet."],"最近记得的":["最近记录","Recent activity"],"还没有。回应一次提醒、完成或放下一次安排，它就会记住。":["暂无记录。","No activity yet."],"清空记忆，从头再来":["清空本地数据","Clear local data"],"确认清空全部记忆":["确认清空","Confirm deletion"],"只改界面上的字。你的时段、计划和建议都保持原样。":["切换语言不会影响已有计划。","Changing language won't affect existing plans."],"默认简体中文；换成别的语言后，也随时能在这里改回来。":["可随时切换。","Change it anytime."],"不用想全，先放一件。之后随时能改，也能再加几件。":["添加目标或日常安排，随时可调整。","Add a goal or routine; edit anytime."],"比如晚上 20:00–22:00。设一次，之后默认重复。":["例如每天 20:00–22:00。","For example, 20:00–22:00 every day."],"先不排，留给你自己":["自由时间","Free time"],"有空":["空闲","Available"],"保留完整时段":["保留时段","Keep block"],"还没选择开始时间。":["请选择开始时间。","Choose a start time."],"还没选择结束时间。":["请选择结束时间。","Choose an end time."],"不用再往里加。":["其余时间暂无安排。","The remaining time is free."],"先忙完这一段，我在。":["喵。","Meow."],"呼噜…（翻了个身）":["呼噜……","Purr..."],"不往通勤里硬塞":["使用完整时段","Use longer time blocks"],"先做出能看的首页，再留一段处理细节。":["先完成首页。","Complete the homepage first."],"先推进这一步，再给细节留点余量。":["优先完成此项。","Do this first."],"例子可以改":["编辑计划","Edit plan"],"有目的的长期习惯":["长期目标","Long-term goal"],"重复安排":["定期安排","Recurring"],"这一段用上了。":["本次已完成","Session complete"],"两段都用上了。":["训练已完成","Sessions complete"],"这一晚歇得不错。":["休息结束","Break complete"],"剩下的时间是你的。不用再往里塞什么，歇一会儿，或者做点别的。":["其余时间暂无安排。","The remaining time is free."],"休息也是安排的一部分，不用再证明什么。剩下的时间照常留白。":["其余时间暂无安排。","The remaining time is free."],"这两段先留给你。":["本次安排","Your schedule"],"今晚先这样留。":["今晚安排","Tonight’s schedule"],"先这样留。":["本次安排","Your schedule"],"已留好 · 今晚":["今晚已安排","Scheduled tonight"],"已留好":["已安排","Scheduled"],"已留好 · 今天":["今日已安排","Scheduled today"],"不往通勤里硬塞；两段都放在完整空闲里。":["使用完整时段。","Use longer blocks."],"不往通勤里硬塞；两段都在完整空闲里。":["使用完整时段。","Use longer blocks."],"休息本身就是安排，不是做完事情才有的奖励。":["安排休息时间。","Scheduled rest."],"从碎片或完整时段里拿一小段，剩下的时间照常留白。":["其余时间暂无安排。","The remaining time is free."],"只占一小段，剩下的时间照常留白。":["其余时间暂无安排。","The remaining time is free."],"剩下的时间不排，留给你自己。":["其余时间暂无安排。","The remaining time is free."],"先留一小段试试，剩下的时间不排。":["其余时间暂无安排。","The remaining time is free."],"这段时间不排别的。怎么用、什么时候歇，你决定。":["已预留休息时间。","Rest time reserved."],"今晚先不排。去歇着，今天辛苦了。":["今晚休息。","Take tonight off."],"这次先不排。不着急，先忙你的。":["本次已取消。","Cancelled this time."],"去好好吃饭。今晚先不排，回来早点歇。":["今晚不安排。","No plans tonight."],"看剧的时候就好好看，别惦记别的。":["看剧时间。","Time for a show."],"到点提醒已开：开始前 10 分钟，猫来问一句。":["提醒已开启。","Reminders on."],"到点提醒已关。想开时再开，不催你。":["提醒已关闭。","Reminders off."],"不排满，也算安排。":["",""],"计划只是最近想推进的事，不是待办清单；没有截止日也没关系。":["",""],"日期只在旅行、某天例外，或计划截止日时才会用到。":["",""],"只是问一句，不用解释，也不会变成打卡。":["",""],"不响铃，只来问一句。":["",""],"不催你，也不打分":["",""],"做完了就点一下，猫会替你高兴":["",""],"写一句就够了，之后再慢慢改。":["",""],"例子只是起点，所有字都能改。":["",""],"PLANS / 最近在推进":["PLANS","PLANS"],"「还没做完」":["未完成","Incomplete"]};
+
+function cleanUICopy(core,lang){
+  const pick=(c,e)=>lang==='en'?e:lang==='zh-Hant'?c.replace(/[\u4e00-\u9fff]/g,ch=>({'浏':'瀏','览':'覽','计':'計','划':'劃','设':'設','置':'置','选':'選','择':'擇','复':'複','频':'頻','调':'調','暂':'暫','单':'單','时':'時','间':'間','欢':'歡','乐':'樂','开':'開','关':'關','统':'統','训':'訓','优':'優','项':'項','动':'動','实':'實','后':'後','里':'裡','务':'務','删':'刪'}[ch]||_hantMap()[ch]||ch)).replace(/周/g,'週'):c;
+  if(_own(CLEAN_UI_COPY,core)) return pick(CLEAN_UI_COPY[core][0],CLEAN_UI_COPY[core][1]);
+  let m;
+  if((m=core.match(/^(.+?)在这儿。$/))) return trText(m[1]);
+  if((m=core.match(/^(.+?)现在：(.*)$/))) return trText(m[1]);
+  if((m=core.match(/^要不要(?:先)?(?:各)?留 (\d+) 分钟(?:给「)?(.+?)(?:」)?？(?:剩下时间先不排。|只占一小段，不用动整晚。|放在完整时段里，不塞进通勤。)$/))) return lang==='en'?trText(m[2])+' · '+m[1]+' min':pick(m[2]+' · '+m[1]+' 分钟','');
+  if((m=core.match(/^今天想留 (\d+) 分钟(.+?)吗？现在不用开始，先告诉我一声。$/)))return lang==='en'?trText(m[2])+' · '+m[1]+' min':pick(m[2]+' · '+m[1]+' 分钟','');
+  if((m=core.match(/^猫替你高兴，(.+?)不排别的$/)))return pick(m[1]+'暂无其他安排','No other plans');
+  if((m=core.match(/^(.+?)这段不排别的。猫替你高兴，今天不用再补。$/)))return pick('已完成，'+m[1]+'暂无其他安排。','Completed. No other plans.');
+  if((m=core.match(/^(.+?) 留给你。不响铃、不倒数，也不催。$/)))return pick(m[1]+' 已安排。',m[1]+' scheduled.');
+  if((m=core.match(/^(.+?) · 照常问一句，不催$/)))return lang==='en'?trText(m[1]):pick(m[1]+' 正常提醒','');
+  if((m=core.match(/^最近记下：(.+)$/)))return pick('最近：','Latest: ')+trText(m[1]);
+  if((m=core.match(/^(.+?)搬到了桌面和 App 里$/)))return lang==='en'?'Selected '+trText(m[1]):pick('已选择'+m[1],'');
+  if((m=core.match(/^LOCAL · (\d+) 条经历$/)))return pick(m[1]+' 条记录',m[1]+' records');
+  if((m=core.match(/^共 (\d+) 条经历 · 还没连云端同步$/)))return pick('共 '+m[1]+' 条记录 · 未同步',m[1]+' records · no sync');
+  if((m=core.match(/^开始前 (\d+) 分钟，猫来问一句。$/)))return pick('开始前 '+m[1]+' 分钟提醒。','Reminder '+m[1]+' min before.');
+  if((m=core.match(/^先推进：(.+?)。之后的时间不排，给未知问题留余量。$/)))return lang==='en'?'Priority: '+trText(m[1]):pick('优先：'+m[1],'');
+  if((m=core.match(/^先推进：(.+?)。\d+ 分钟.+?，之后不排，给未知问题留余量，也留点空。$/)))return lang==='en'?'Priority: '+trText(m[1]):pick('优先：'+m[1],'');
+  if((m=core.match(/^今晚先留 (\d+) 分钟(.+?)，之后不排，给细节留点余量，也留点空。$/)))return lang==='en'?'Tonight: '+trText(m[2])+' · '+m[1]+' min':pick('今晚：'+m[2]+' · '+m[1]+' 分钟。','');
+  if((m=core.match(/^明天 · (.+?)也照常：(.+?)。.*$/)))return lang==='en'?'Tomorrow: '+m[2]:pick('明天：'+m[2],'');
+  if((m=core.match(/^日常时段照常：(.+?)。.*$/)))return pick('常用时段：'+m[1]+'。','Usual hours: '+m[1]);
+  if((m=core.match(/^今晚 晚上 (.+?) 有空。$/)))return pick('今晚 '+m[1]+' 空闲',m[1]+' available tonight');
+  if((m=core.match(/^(.+?) · 例子可以改$/)))return trText(m[1]);
+  return null;
+}
+
 function trText(raw){
   const lang = state.lang;
-  if(lang === 'zh-Hans' || !raw) return raw;
+  if(!raw) return raw;
+  const copy=cleanUICopy(raw.trim().replace(/\s+/g,' '),lang);
+  if(copy!==null) return copy;
+  if(lang === 'zh-Hans') return raw;
   if(!/[\u4e00-\u9fff]/.test(raw)){
     return lang === 'en' ? raw.replace(/。/g, '.').replace(/、/g, ', ') : raw;
   }
@@ -3114,7 +3146,7 @@ function trText(raw){
   return out === core ? raw : (lead + out + trail);
 }
 function applyLang(root){
-  if(!root || !state.lang || state.lang === 'zh-Hans') return;
+  if(!root || !state.lang) return;
   const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
   const nodes = []; let n;
   while((n = tw.nextNode())) nodes.push(n);
@@ -3328,7 +3360,7 @@ function homeEmptyHTML(){
   if(sk.schedule && sk.plan){
     return '<div class="empty-ok"><h2 class="home-lead">今天先不排，也可以。</h2><p class="home-sub">时间是你的，不用现在决定。</p></div>'+
       '<div class="home-section"><p class="section-label">想安排时，从这里开始</p><div class="collapsed-list">'+collapsedRowHTML('schedule')+collapsedRowHTML('plan')+'</div></div>'+
-      '<p class="empty-foot">不排满，也算安排。</p>';
+      '';
   }
   let h='<div><h2 class="home-lead">今天还没安排。</h2><p class="home-sub">不用先填什么。想设的时候，再设。</p></div>';
   h+='<div class="home-section"><p class="section-label">可以先看看，两件都能跳过</p><div class="cards">'+
@@ -3390,7 +3422,7 @@ function suggestPendingHTML(s){
       '<button class="btn btn-on-dark-soft" onclick="openAdjustSheet()">调整</button>'+
       '<button class="btn btn-on-dark-ghost" onclick="clearSuggestionDirect()">'+ghost+'</button>'+
     '</div>'+
-    '<div class="suggest-foot"><span>不催你，也不打分</span><span class="suggest-foot-links"><button class="suggest-link dim" onclick="markRested()">今天到这儿</button><button class="suggest-link" onclick="openChangeSheet()">临时有事？</button></span></div>'+
+    '<div class="suggest-foot"><span class="suggest-foot-links"><button class="suggest-link dim" onclick="markRested()">今天到这儿</button><button class="suggest-link" onclick="openChangeSheet()">临时有事？</button></span></div>'+
   '</section>';
 }
 function suggestAcceptedHTML(s){
@@ -3403,12 +3435,12 @@ function suggestAcceptedHTML(s){
     rows+='<div class="accepted-row '+(r.rest?'rest':'')+'"><span class="accepted-time">'+r.time+'</span><span class="accepted-task">'+esc(r.task)+'</span></div>';
   });
   return '<section class="suggest-card" aria-label="已留好的时间">'+
-    '<div class="suggest-top"><span class="suggest-label"><span class="pulse-dot"></span>'+label+'</span><span class="suggest-slot-pill">不打卡 · 不打分</span></div>'+
+    '<div class="suggest-top"><span class="suggest-label"><span class="pulse-dot"></span>'+label+'</span></div>'+
     '<h2 class="suggest-h">'+title+'</h2>'+
     '<div class="accepted-rows">'+rows+'</div>'+
     '<p class="accepted-note">'+esc(acceptedNote(s))+'</p>'+
     '<div class="accepted-actions cols-3"><button class="btn btn-on-dark" onclick="completeSuggestion()">完成了</button><button class="btn btn-on-dark-soft" onclick="openAdjustSheet()">改一下</button><button class="btn btn-on-dark-ghost" onclick="clearSuggestionDirect()">取消这次</button></div>'+
-    '<div class="suggest-foot"><span>做完了就点一下，猫会替你高兴</span><span class="suggest-foot-links"><button class="suggest-link dim" onclick="markRested()">今天到这儿</button><button class="suggest-link" onclick="openChangeSheet()">临时有事？</button></span></div>'+
+    '<div class="suggest-foot"><span class="suggest-foot-links"><button class="suggest-link dim" onclick="markRested()">今天到这儿</button><button class="suggest-link" onclick="openChangeSheet()">临时有事？</button></span></div>'+
   '</section>';
 }
 function homeDoneHTML(s){
@@ -3583,7 +3615,7 @@ function renderSchedule(){
   h+='<div class="schedule-section"><p class="section-label">完整时段</p><p class="section-hint">适合专注、出门，或需要整块时间的事。</p><div class="time-card">'+blocks+'</div><button class="add-row" onclick="addBlock()">'+icon('plus',15)+'添加一个时段</button></div>';
   h+='<div class="schedule-section"><p class="section-label">碎片时间（可选）</p><p class="section-hint">通勤、午休，适合 10–20 分钟的小事。</p>'+frags+'<button class="add-row" onclick="addFragment()">'+icon('plus',15)+'加一段碎片时间</button></div>';
   h+='<div class="exception-card"><strong>要出门，或某天不方便？</strong><p>旅行暂停几天，到时间自动恢复；也可以只改某一天。</p>'+scheduleStatusHTML()+'<button class="btn btn-secondary btn-sm" onclick="openExceptionSheet()">设置暂停 / 例外</button></div>';
-  h+='<p class="empty-foot">日期只在旅行、某天例外，或计划截止日时才会用到。</p>';
+  
   if(state.routineError) h+='<p class="form-error">'+esc(state.routineError)+'</p>';
   const sticky='<div class="sticky-bar"><p class="sticky-note">保存后默认重复，不用每天填。</p>'+
     '<button class="btn btn-primary btn-block" onclick="saveRoutine()">'+(isEdit?'保存修改':'保存，之后每周生效')+'</button>'+
@@ -3702,7 +3734,7 @@ function renderPlanEdit(){
   }
 
   const sticky='<div class="sticky-bar">'+(state.draftError?'<p class="form-error" style="margin:0 0 3px">'+esc(state.draftError)+'</p>':'')+
-    '<p class="sticky-note">'+(d.kind==='custom'?'写一句就够了，之后再慢慢改。':'例子只是起点，所有字都能改。')+'</p>'+
+    
     '<button class="btn btn-primary btn-block" onclick="savePlan()">'+(isEdit?'保存修改':'保存，回首页看建议')+'</button>'+
     (isEdit?'<button class="btn mem-danger btn-block" onclick="deletePlan(\''+d.planId+'\')">删除这件事</button>':'')+
     '<button class="btn btn-ghost btn-block" onclick="cancelPlanEdit()">先不保存，回首页</button></div>';
@@ -3745,7 +3777,7 @@ function renderPlans(){
     h+='<div class="mt-12"><button class="add-row" onclick="openCategory()">'+icon('plus',15)+'再加一件想做的事</button></div>';
     h+='<p class="plans-multi-note">'+icon('info',13)+'<span>想同时推进几件都可以。没做完的不会自动堆到明天，也不用一次想全。</span></p>';
   }
-  h+='<p class="empty-foot">计划只是最近想推进的事，不是待办清单；没有截止日也没关系。</p>';
+  
   return '<div class="app-screen"><div class="app-scroll '+appScrollClass()+'">'+h+'</div>'+tabbar('plans')+'</div>';
 }
 
@@ -3765,9 +3797,9 @@ function petStageHTML(c, withChips){
     }).join('')+'</div>';
   }
   return '<div class="pet-stage" data-mood="'+m+'">'+
-    '<div class="pet-stage-top"><span class="pet-live"><i></i>ON DESKTOP · 常在</span><span>'+esc(MOOD_TAGS[m]||'待机')+'</span></div>'+
+    
     '<div class="pet-canvas">'+catSVG(c.id,m)+'</div>'+
-    '<p class="pet-stage-line">'+esc(petLine())+'</p>'+chips+
+    chips+
   '</div>';
 }
 function renderCompanion(){
@@ -3777,12 +3809,6 @@ function renderCompanion(){
     h+='<header class="page-head"><p class="overline">陪伴 · 完全可选</p><h1 class="screen-title mt-6" style="margin-top:7px">'+esc(c.name)+'在这儿。</h1><p class="screen-sub">它会一直在桌面角落和 App 里，不催你，也不参与打分。没有它，Life OS 一样能用。</p></header>';
     h+=petStageHTML(c,true);
     h+=memoryCardHTML();
-    h+='<div class="pet-facts">'+
-      '<div class="pet-fact">'+icon('spark',15)+'<span><b>完成一段：</b>它换成庆祝的样子，说「刚才这一段，是真的用上了」。不发积分，也没有连击。</span></div>'+
-      '<div class="pet-fact">'+icon('moon',15)+'<span><b>没做完 / 今天到这儿：</b>它不叹气，只说没做的不用补，今天也辛苦了，好好休息。</span></div>'+
-      '<div class="pet-fact">'+icon('paw',15)+'<span><b>平时：</b>它陪你专注和休息，已有的原画动作随状态切换。拖动桌宠能换位置，点它一下它会理你。</span></div>'+
-      '</div>';
-    h+='<div class="companion-note">'+icon('info',15)+'<span>「'+esc(c.trait)+'」。换不换、留不留都由你决定；猫猫不会出现在欢迎页，也不会默认分配。</span></div>';
     h+='<div class="companion-actions"><button class="btn btn-primary btn-block" onclick="navTab(\'today\')">回首页</button><button class="btn btn-secondary btn-block" onclick="changeCat()">换一只</button><button class="btn btn-ghost btn-block" onclick="removeCat()">让它先休息（移除陪伴）</button></div>';
   } else {
     h+='<header class="page-head"><p class="overline">陪伴 · 完全可选</p><h1 class="screen-title mt-6" style="margin-top:7px">要不要一只猫陪着？</h1><p class="screen-sub">它不会催你，也不参与打分。不选，Life OS 一样能用。</p></header>';
@@ -3978,7 +4004,6 @@ function renderPetSheet(){
   const m=state.mood||'idle';
   let body=sheetHeadHTML('桌面陪伴 · 在哪都在')+
     '<h2>'+esc(c.name)+'现在：'+esc(MOOD_TAGS[m])+'</h2>'+
-    '<p class="sheet-sub">'+esc(petLine())+'</p>'+
     '<div class="pet-sheet-stage" data-mood="'+m+'">'+
       '<div class="pet-canvas">'+catSVG(c.id,m)+'</div>'+
       '<div class="pet-states" role="group" aria-label="换一个状态">'+MOOD_ORDER.map(function(k){
@@ -4001,7 +4026,7 @@ function renderReminderSheet(){
     '<div class="rem-topline"><span class="rem-date">'+esc(dateTxt)+'</span><span class="rem-top-right"><span class="rem-preview">提前 10 分钟</span><button class="rem-close" aria-label="先不回应，关闭提醒" onclick="dismissSheet()">'+icon('close',15)+'</button></span></div>'+
     '<div class="rem-clock"><strong>'+esc(info.remindAt)+'</strong><span>还有 10 分钟到 '+esc(info.start)+'</span></div>'+
     '<div class="rem-stage"><span class="rem-orb o1"></span><span class="rem-orb o2"></span><div class="rem-cat" data-mood="'+mood+'">'+catSVG(catId,mood)+'</div></div>'+
-    '<p class="rem-whisper">不响铃，只来问一句。</p>'+
+    
   '</div>';
   let card='';
   if(!result){
@@ -4012,7 +4037,7 @@ function renderReminderSheet(){
         const ic={ready:'check',done:'spark',slept:'moon',busy:'clock'}[o.key];
         return '<button class="rem-opt'+(primary?' primary':'')+'" onclick="respondReminder(\''+o.key+'\')"><span class="rem-opt-icon">'+icon(ic,15)+'</span><span class="rem-opt-copy"><strong>'+esc(o.label)+'</strong><span>'+esc(o.sub)+'</span></span>'+icon('chevronRight',15)+'</button>';
       }).join('')+'</div>'+
-      '<p class="rem-foot">只是问一句，不用解释，也不会变成打卡。</p></div>';
+      '</div>';
   } else {
     card='<div class="rem-card rem-result"><div class="rem-card-top"><span class="rem-pill"><i></i>'+esc(result.tag)+'</span><span class="rem-scope">日常时段不变</span></div>'+
       '<h2>'+esc(result.title)+'</h2><p class="rem-ask">'+esc(result.body)+'</p>'+
@@ -5040,7 +5065,7 @@ function cancelActiveRun(){ if(state) state.locked=false; }
 function memoryEvents(){
   return (window.LifeOSMemory && window.LifeOSMemory.events) ? window.LifeOSMemory.events() : [];
 }
-function _memPick(zh,en,tw){ return state.lang==='en' ? en : (state.lang==='zh-Hant' ? tw : zh); }
+function _memPick(zh,en,tw){ const copy=cleanUICopy(String(zh).trim(),state.lang); return copy!==null?copy:(state.lang==='en' ? en : (state.lang==='zh-Hant' ? tw : zh)); }
 function _memDay(ts){
   const d=new Date(ts||Date.now());
   if(state.lang==='en') return _MON_EN[d.getMonth()+1]+' '+d.getDate();
@@ -5097,7 +5122,7 @@ function _memEventText(ev){
   if(ev.t==='cat'){
     const c=catById(ev.cat);
     const nm=c ? trText(c.name) : '';
-    return _memPick((nm||'一只猫')+'搬到了桌面和 App 里',(nm||'A cat')+' moved onto your desktop and app',(nm||'一隻貓')+'搬到了桌面和 App 裡');
+    return _memPick('已选择'+(nm||'一只猫'),'Selected '+(nm||'a cat'),'已選擇'+(nm||'一隻貓'));
   }
   return '';
 }
