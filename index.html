@@ -2655,9 +2655,13 @@ function countdownText(ds){
   return '离 '+formatMD(ds)+' 还有 '+n+' 天。';
 }
 function timeOptions(selected){
-  let out='';
-  for(let m=5*60;m<=23*60;m+=30){const t=fromMin(m);out+='<option value="'+t+'"'+(t===selected?' selected':'')+'>'+t+'</option>';}
-  return out;
+  const values=[];
+  for(let m=5*60;m<=23*60;m+=10) values.push(fromMin(m));
+  // Keep an existing exact minute (including legacy/off-grid times) selected.
+  if(typeof selected==='string' && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(selected) && !values.includes(selected)){
+    values.push(selected); values.sort();
+  }
+  return values.map(function(t){return '<option value="'+t+'"'+(t===selected?' selected':'')+'>'+t+'</option>';}).join('');
 }
 function nextSeq(prefix){ nextSeq.n = (nextSeq.n||100)+1; return prefix+nextSeq.n; }
 
